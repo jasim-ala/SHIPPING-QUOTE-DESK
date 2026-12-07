@@ -4,7 +4,7 @@ Approved V4 interface and the existing freight review rules, packaged separately
 
 ## Current status
 
-Implementation and local hosted-mode verification complete. Vercel build succeeded on 7 December 2026. The first upload automatically became the project production deployment; its root alias serves the UI, while database requests fail closed with HTTP 503. Remote database authorization/configuration and live end-to-end verification are pending. A request to temporarily pause this new deployment was blocked by automatic approval review and awaits user permission. Do not describe this as a deployed persistent app until those checks pass.
+[Live portfolio demo](https://shipping-quote-desk.vercel.app/) on Vercel with a dedicated Turso Starter database. No GitHub or Vercel sign-in is needed for visitors. On 7 December 2026, a fresh visitor session saved and approved a synthetic RFQ, performed two sandbox handoffs that produced a single deal, and retained the approved RFQ and deal after refresh. The test session was ended and cleaned up. No external CRM, email, or AI was connected.
 
 ## Run the hosted mode locally
 
@@ -37,8 +37,8 @@ Open http://localhost:4320. Start a private demo, choose a sample in New Enquiry
 Authorized target: existing standalone Vercel project `shipping-quote-desk`, project ID `prj_AH2zGhXEPpd7wkRLIO71qZvnH2L7`, team `jasim-alas-projects`. Do not create a duplicate or link another project.
 
 1. Authorize a NEW dedicated Turso **libSQL** database on the $0 plan through the provider/Marketplace consent flow. Never reuse an existing application's database. If the interface requires a paid plan, billing/card, or expanded account access, stop.
-2. Configure `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` privately as Vercel server environment variables for this project. No `NEXT_PUBLIC_` prefixes and no secrets in chat. The URL must be `libsql://<dedicated-host>.turso.io`. No file fallback is allowed in production.
-3. Apply the three versioned migrations once using the same new database credentials, with `CONFIRM_DEDICATED_DEMO_DATABASE=yes npm run migrate`. Credentials must already be in the private process environment. This imports schema only; it never reads `.data`.
+2. Configure `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` privately as Vercel server environment variables for this project. No `NEXT_PUBLIC_` prefixes and no secrets in chat. The URL must be `libsql://<dedicated-host>.turso.io`. No file fallback is allowed in production. The deployed project receives both variables from its Turso Starter Marketplace connection.
+3. Apply the three versioned migrations once using the same new database credentials, with `CONFIRM_DEDICATED_DEMO_DATABASE=yes npm run migrate`. Credentials must already be in the private process environment. This imports schema only; it never reads `.data`. The production release applied the migrations as a guarded Vercel build step using only the dedicated project’s environment variables.
 4. Build/test, then `node scripts/package.mjs` creates an explicitly vetted deployment manifest. Deploy the manifest to the named project with Node.js 24, `npm run build`, output `public`. Keep preview protection enabled while testing.
 5. Verify the real deployment entry, cookie, approval, out-of-date rejection, handoff/retry, isolation and database persistence. Only then configure the explicitly authorized portfolio production audience and verify a fresh signed-out browser. A Vercel login wall is not recruiter access. No custom domain or paid services are required by this code.
 
@@ -49,6 +49,6 @@ Vercel settings are in `vercel.json`; `api/index.mjs` validates deployment hosts
 - https://vercel.com/docs/marketplace-storage — Marketplace durable relational storage and Turso integration.
 - https://vercel.com/docs/functions/runtimes/node-js — Node Functions runtime.
 - https://docs.turso.tech/sdk/ts/reference — libSQL client and transactional batch semantics.
-- https://turso.tech/pricing — $0 plan advertised; actual Marketplace/account eligibility has not been verified.
+- https://turso.tech/pricing — $0 plan advertised; the live project uses the Marketplace Starter $0 plan.
 
 See `docs/VERIFICATION.md` for exact verified and pending checks.
