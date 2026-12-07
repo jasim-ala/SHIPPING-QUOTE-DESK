@@ -1,0 +1,14 @@
+.data/
+.vercel/
+node_modules/
+.env*
+docs/
+tests/
+migrations/
+public/
+scripts/preview.mjs
+scripts/prepare.mjs
+scripts/migrate.mjs
+scripts/package.mjs
+scripts/source-package.mjs
+README.md

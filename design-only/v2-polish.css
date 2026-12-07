@@ -1,0 +1,28 @@
+/* V2: restrained navigation treatment. Content surfaces remain sharp and opaque. */
+.shell{background:#12323f}.workspace-main{background:#f5f4ef;min-width:0}
+.sidebar{background:#122e3b;border-right:1px solid #35535e;box-shadow:inset 0 1px 0 #ffffff1c;isolation:isolate}
+/* Opaque base is the fallback when backdrop filtering is unavailable. */
+@supports ((backdrop-filter:blur(8px)) or (-webkit-backdrop-filter:blur(8px))){
+ .sidebar{background:rgba(18,46,59,.93);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+.sidebar .nav{gap:9px}
+.sidebar .nav a{font-family:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif;font-weight:600;letter-spacing:.01em;border-radius:999px;color:#d3e2e5;min-height:46px;position:relative;background:transparent;border:1px solid transparent;padding:11px 14px;isolation:isolate}
+.sidebar .nav a::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#ffffff0e;opacity:0;transition:opacity 140ms ease;z-index:-1;pointer-events:none}
+.sidebar .nav a:hover::before{opacity:1}
+.sidebar .nav a.active{background:#315762;color:#fff;border-color:#729a9e;box-shadow:inset 0 1px 0 #ffffff18}
+.sidebar .nav a.active .nav-icon{color:#b6e8dc}
+.sidebar .nav a:focus-visible{outline:3px solid #ffd584;outline-offset:3px;color:#fff}
+.sidebar .nav-count{background:#ffffff16;color:#edf7f6;border-radius:999px;padding:1px 7px;min-width:22px;text-align:center;font-family:inherit}
+.sidebar .workspace{letter-spacing:.12em;color:#afc7cc;font-size:11px;margin-top:39px;margin-bottom:15px}
+.sidebar-foot{color:#b8cdd0}.sidebar-foot .sandbox-label{color:#bbd3d6}
+.panel,.panel-head,.panel-body,.table-wrap{backdrop-filter:none;-webkit-backdrop-filter:none}
+.queue-summary{gap:12px 24px}.toolbar{padding-top:20px;padding-bottom:20px}.rfq-id{letter-spacing:.035em}.row-time{color:#63797e}.queue-tip{max-width:880px}
+@media(prefers-reduced-transparency:reduce){.sidebar{background:#122e3b;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:700px){
+ .sidebar{padding:18px 16px 12px;border-right:0;border-bottom:1px solid #35535e}
+ .sidebar .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;overflow:visible;margin-top:18px}
+ .sidebar .nav a{justify-content:center;text-align:center;font-size:12px;letter-spacing:0;padding:10px 3px;min-height:44px;gap:0}
+ .sidebar .nav-count{display:none}.sidebar .nav a:focus-visible{outline-offset:1px}
+ .queue-summary{gap:8px 14px}.queue-table td:last-child .badge{font-size:11px}
+}

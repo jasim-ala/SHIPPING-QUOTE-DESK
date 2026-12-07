@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Jebel Ali to Mombasa · Ocean",
+    "text": "Contact: amina@alnoor-demo.example.test\nOrigin: Jebel Ali, UAE\nDestination: Mombasa, Kenya\nCargo: 12 pallets of boxed machine parts, non-hazardous\nWeight: 2400 kg\nReady date: 2027-03-15\nMode: Ocean\n\nPlease confirm the information required for a port-to-port quotation. This is a fictional training enquiry."
+  },
+  {
+    "name": "Dubai to Muscat · Needs clarification",
+    "text": "Contact: logistics@dune-demo.example.test\nOrigin: Dubai, UAE\nDestination: Muscat, Oman\nCargo: 6 pallets of spare parts\nMode: Road\n\nWeight and pickup date are not confirmed. Fictional training enquiry."
+  },
+  {
+    "name": "Dubai to Heathrow · Air",
+    "text": "Hi team, contact me at ops@falcon-demo.example.test for an air freight quote from Dubai to Heathrow.\nCargo: camera accessories, 4 boxes\nTotal weight is 130 kg.\nReady on 2027-04-02.\nFictional training enquiry."
+  },
+  {
+    "name": "Conflicting weights · Check source",
+    "text": "Contact: buyer@sample.example.test\nOrigin: Abu Dhabi, UAE\nDestination: Hamburg, Germany\nCargo: industrial spare parts\nWeight: 900 kg\nWeight: 1200 kg\nReady date: 2027-04-10\nMode: Ocean\nFictional training enquiry; sender must confirm gross weight."
+  }
+]

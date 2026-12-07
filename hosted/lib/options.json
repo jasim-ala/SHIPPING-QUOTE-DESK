@@ -1,0 +1,57 @@
+{
+  "contact": [
+    "",
+    "amina@alnoor-demo.example.test",
+    "logistics@dune-demo.example.test",
+    "ops@falcon-demo.example.test",
+    "buyer@sample.example.test"
+  ],
+  "origin": [
+    "",
+    "Jebel Ali, UAE",
+    "Dubai, UAE",
+    "Dubai",
+    "Abu Dhabi, UAE"
+  ],
+  "destination": [
+    "",
+    "Mombasa, Kenya",
+    "Muscat, Oman",
+    "Heathrow",
+    "Hamburg, Germany"
+  ],
+  "cargo": [
+    "",
+    "12 pallets of boxed machine parts, non-hazardous",
+    "6 pallets of spare parts",
+    "camera accessories, 4 boxes",
+    "industrial spare parts"
+  ],
+  "weight": [
+    "",
+    "2400",
+    "130",
+    "900",
+    "1200"
+  ],
+  "unit": [
+    "",
+    "kg",
+    "tonne",
+    "lb"
+  ],
+  "readyDate": [
+    "",
+    "2027-03-15",
+    "2027-04-02",
+    "2027-04-10"
+  ],
+  "mode": [
+    "",
+    "Ocean",
+    "Road",
+    "Air",
+    "Rail",
+    "Multimodal"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "shipping-quote-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/local.mjs",
+    "dev": "node --watch src/local.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "account": "node scripts/account.mjs",
+    "setup:demo": "node scripts/setup-demo.mjs"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "api/index.mjs",
+    "bytes": 1889,
+    "sha256": "4c0eaeaa715d9d4eca3b2b9b0450416095f437b96fdc1c6a1c0a9062290310b2"
+  },
+  {
+    "file": "lib/database.mjs",
+    "bytes": 963,
+    "sha256": "249c2f635bd291ac2813f13b3072e3060d83542da60c2f05e27dead118f1399a"
+  },
+  {
+    "file": "lib/demo.mjs",
+    "bytes": 7445,
+    "sha256": "b0b4843df5a4cbffb77ba6c546b6857a1eee86de6734f8251fb492db82b098d0"
+  },
+  {
+    "file": "lib/fixtures.json",
+    "bytes": 1274,
+    "sha256": "aa3d90edf24be5fa7329b6538cd925497edec9aa2c87db78ccc030c14b1fe3e1"
+  },
+  {
+    "file": "lib/migrate.mjs",
+    "bytes": 835,
+    "sha256": "f48ae24e50fc5fc20b488f2d6c829800fb1bdc8fd5ca67454d6bb80ff7d446a7"
+  },
+  {
+    "file": "lib/options.json",
+    "bytes": 871,
+    "sha256": "85d61939ced63b80fa429308bfedef450b653bf2fd6400e9b236492daf633a0b"
+  },
+  {
+    "file": "package-lock.json",
+    "bytes": 8785,
+    "sha256": "a60ec1a4b615b1ccddbe7133d720541cdf41148ad2a6a9f458181cdfae55a870"
+  },
+  {
+    "file": "package.json",
+    "bytes": 371,
+    "sha256": "1470bd34049bfb5e04332b87ec0d1eb263e71e80e34038527b7a87498ccac1d0"
+  },
+  {
+    "file": "scripts/build.mjs",
+    "bytes": 2847,
+    "sha256": "36bbf436f634d609fbe4cda1ce4419935008cfe5e51c23219d169de584ac20be"
+  },
+  {
+    "file": "scripts/welcome.txt",
+    "bytes": 1382,
+    "sha256": "690759e775ed314023658c695e54d1e785468ef104a7b79822a5d770f3c15589"
+  },
+  {
+    "file": "shared/api.mjs",
+    "bytes": 13737,
+    "sha256": "2910552a555f3c918dc98acfe0a6307fb12c466ad399cfaa2e6742dd11e381d1"
+  },
+  {
+    "file": "shared/domain.mjs",
+    "bytes": 5296,
+    "sha256": "b55c0edf32adb9cd679bd5d823e88d6c6d39d13a0ac23e6bf07da5ad8d7a0a51"
+  },
+  {
+    "file": "ui/app.js",
+    "bytes": 24532,
+    "sha256": "5ecd031a5a946fd1ba78b9c8dbb39f0bd4c78374f4378c8cb382d566d3c906df"
+  },
+  {
+    "file": "ui/index.html",
+    "bytes": 509,
+    "sha256": "689ee31b2a43c70df2ac0314e286d5fd1761d0e6b29ffda946ea6658cf37e9f3"
+  },
+  {
+    "file": "ui/style.css",
+    "bytes": 39233,
+    "sha256": "93d75bf81ce531cffb3cc6fd419baa8b2119a6a08026bdc6140fa27e8a188078"
+  },
+  {
+    "file": "vercel.json",
+    "bytes": 1158,
+    "sha256": "54f69bbac982983696670f3baf0190f5e4597a818c39349dfd32da85f3c01d59"
+  }
+]

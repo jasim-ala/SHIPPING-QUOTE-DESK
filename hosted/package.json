@@ -1,0 +1,6 @@
+{
+ "name":"shipping-quote-desk-hosted-demo","version":"1.0.0","private":true,"type":"module",
+ "engines":{"node":"24.x"},
+ "scripts":{"prepare:source":"node scripts/prepare.mjs","build":"node scripts/build.mjs","test":"node --test tests/*.test.mjs","preview":"node scripts/preview.mjs","migrate":"node scripts/migrate.mjs"},
+ "dependencies":{"@libsql/client":"0.18.0"}
+}
